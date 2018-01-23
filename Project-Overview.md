@@ -15,14 +15,6 @@ Individually or in pairs, you will execute a basic distributed processing resear
 
 Any project that explores or integrates fundamental distributed processing components are allowable. Though you should talk to the professor about the details, this can include projects you are already working on outside the context of this class, e.g. for your research or as a hobby.
 
-# Project Milestones
-- [ ] Defining your team and project scope
-- [ ] Pre-proposal meeting
-- [ ] Formal project proposal (10%)
-- [ ] Midterm progress report meeting
-- [ ] Oral presentation (30%)
-- [ ] Final report (60%)
-
 # Project Ideas
 
 ### **Projects related to things I do:**
