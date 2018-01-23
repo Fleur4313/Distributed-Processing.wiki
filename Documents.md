@@ -1,3 +1,11 @@
+# Project Milestones
+- [ ] Defining your team and project scope
+- [ ] Pre-proposal meeting
+- [ ] Formal project proposal (10%)
+- [ ] Midterm progress report meeting
+- [ ] Oral presentation (30%)
+- [ ] Final report (60%)
+
 # Proposal
 1. Due 2/9 [link](https://docs.google.com/document/d/1sVpJfp-hbRvlBOmF1Jqevl2HqKbxVOQtsCX9BdPGp08/edit?usp=sharing)
 # Report
