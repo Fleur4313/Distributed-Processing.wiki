@@ -17,7 +17,7 @@ Any project that explores or integrates fundamental distributed processing compo
 
 # Project Ideas
 
-### **Projects related to things I do:**
+## **Projects related to things I do:**
 
 Motivate and extend the Stack Trace Analysis Tool (http://www.youtube.com/watch?v=Lv8rR03ez04) with one or more of the following extensions: 
 1. Support for attaching power/energy profile information to stack trace samples, 
@@ -30,9 +30,9 @@ Using tree-based computing (www.paradyn.org/mrnet) for traditionally non-hierarc
 
 I'd be happy to discuss these with any potentially interested people.
 
-### **Project suggestions from others:**
+## **Project suggestions from others:**
 
-High Speed Network Performance Resilience
+### **High Speed Network Performance Resilience**
 
 What is the root cause of the lack of resilience in High Speed Network (HSN) performance? Add latency tracing to the Linux RDMA subsystem and analyze communication performance, especially on the receiver.
 
@@ -40,19 +40,19 @@ HSNs have huge performance advantages over lossy networks such as Ethernet. Howe
 
 There are multiple potential sources of latency variability in networks. Perhaps the only unavoidable source is congestion. Consider the following videos:
 
-Rush Hour (ideal traffic)
-vimeo.com/106226560 (Links to an external site.)Links to an external site.
+* Rush Hour (ideal traffic)
+https://vimeo.com/106226560
 
-Ethiopian intersection (mild congestion)
-youtube.com/watch?v=UEIn8GJIg0E (Links to an external site.)Links to an external site.
+* Ethiopian intersection
+https://www.youtube.com/watch?v=UEIn8GJIg0E
 
-Chinese interstate (blocking)
-youtube.com/watch?v=iKhsPO6yYko (Links to an external site.)Links to an external site.
+* Chinese interstate 
+https://www.youtube.com/watch?v=iKhsPO6yYko
 
-We would prefer networks to behave as in the first video, in which every message is perfectly interleaved. More often,
-we observe queues build up suddenly (see second video), causing variable performance. Note that the cars are fine-grained, one-sided and asynchronous, yet the traffic still exhibits congestion shockwaves. The third video shows an extreme case. Blocking can be seen on HSNs in the Parking Lot Problem, for example, in which multiple flows are treated as one (getting less than their fair share) on subsequent hops of a fabric.
+We would prefer networks to behave as in the first video, in which every message is perfectly interleaved. More often, we observe queues build up suddenly (see second video), causing variable performance. Note that the cars are fine-grained, one-sided and asynchronous, yet the traffic still exhibits congestion shockwaves. The third video shows an extreme case. Blocking can be seen on HSNs in the Parking Lot Problem, for example, in which multiple flows are treated as one (getting less than their fair share) on subsequent hops of a fabric.
 
-System Confidence (my fork has some minor but helpful modifications for comparing individual ranks and is available at https://github.com/agshew/sysconfidence (Links to an external site.)Links to an external site.) is a good way to obtain latency distributions typical of a given network. However, it cannot show whether spikes in latency are the fault of the network or the system software.
+### **System Confidence**
+(my fork has some minor but helpful modifications for comparing individual ranks and is available at https://github.com/agshew/sysconfidence ) is a good way to obtain latency distributions typical of a given network. However, it cannot show whether spikes in latency are the fault of the network or the system software.
 
 In fact, there is good reason to believe that the system software on the Linux receiver is causing more variable performance than we expect to see from congestion alone. Tracing latencies in the kernel will help identify the cause of extreme variability. Regardless of the source, this lack of performance resilience is a problem that even fine-grained, one-sided asynchronous programming models will not be able to ignore as we continue to scale up systems.
 
@@ -72,18 +72,18 @@ and especially http://lwn.net/Articles/383362/ (Links to an external site.)Links
 
 Ideally, the student would submit their patches to the Linux kernel. I know this can be intimidating for many people. However, my experiences in getting changes accepted have been positive and I will help the student prepare their patch submission.
 
-### **Project ideas given in previous semesters**
+## **Project ideas given in previous semesters**
 
-Project Hail (mostly due to Jeff Garzik and Pete Zaitcev at RHT) is here: http://hail.wiki.kernel.org/index.php/Main_Page The most interesting part of this is CLD. Your students who are filesystem-inclined could build a distributed file system (or storage for a distributed version-control system) (see FUSE or MacFUSE for this or any other fs project); your students who are database-inclined could build a distributed implementation of datalog, a more interesting KVS, or a column-oriented db (ala bigtable, etc).
+* Project Hail (mostly due to Jeff Garzik and Pete Zaitcev at RHT) is here: http://hail.wiki.kernel.org/index.php/Main_Page The most interesting part of this is CLD. Your students who are filesystem-inclined could build a distributed file system (or storage for a distributed version-control system) (see FUSE or MacFUSE for this or any other fs project); your students who are database-inclined could build a distributed implementation of datalog, a more interesting KVS, or a column-oriented db (ala bigtable, etc).
 
-Cliff Moon's dynomite (Links to an external site.)Links to an external site. implementation of Amazon Dynamo. Design a reliable, resilient "shopping cart," "auction" or "gift registry" service. Or find a distributed application that the dynamo model isn't suitable for and build enough glue to make it work!
+* Cliff Moon's dynomite (Links to an external site.)Links to an external site. implementation of Amazon Dynamo. Design a reliable, resilient "shopping cart," "auction" or "gift registry" service. Or find a distributed application that the dynamo model isn't suitable for and build enough glue to make it work!
 
-The Qpid implementation of the AMQP messaging protocol is far better than almost any alternative basis for inter-machine communication in nearly any paradigm. See amqp.org and qpid.apache.org (there are lots of language bindings; c++, python, ruby, and java are all in Fedora, I think). There are a lot of cool things you can do with that; I would suggest distributed coordination framework/orchestration language, etc. But I guess I'd suggest considering using Qpid instead of sockets or XDR for almost any distributed application.
+* The Qpid implementation of the AMQP messaging protocol is far better than almost any alternative basis for inter-machine communication in nearly any paradigm. See amqp.org and qpid.apache.org (there are lots of language bindings; c++, python, ruby, and java are all in Fedora, I think). There are a lot of cool things you can do with that; I would suggest distributed coordination framework/orchestration language, etc. But I guess I'd suggest considering using Qpid instead of sockets or XDR for almost any distributed application.
 
-Remote management stuff/RPC stuff: build an interesting service and expose it via QMF (http://qpid.apache.org/qpid-management-framework.html) or XML-RPC (built in to python or ruby standard libraries IIRC). Or use XML-RPC/etc to make a "mashup" of existing web services (e.g. twitter, blogs, weather, stocks, whatever). How do you handle failure? Or conflicts?
+* Remote management stuff/RPC stuff: build an interesting service and expose it via QMF (http://qpid.apache.org/qpid-management-framework.html) or XML-RPC (built in to python or ruby standard libraries IIRC). Or use XML-RPC/etc to make a "mashup" of existing web services (e.g. twitter, blogs, weather, stocks, whatever). How do you handle failure? Or conflicts?
 
-Distributed testing: how do you write unit tests for distributed applications? (this is an extremely open-ended question, obviously.) How far can you go using Amazon EC2 or Condor with the VM universe to set up repeatable test harnesses that can be run from a script (or even on a single machine)? More generally, developing a cool application on top of Amazon EC2 or Condor might be a good project.
+* Distributed testing: how do you write unit tests for distributed applications? (this is an extremely open-ended question, obviously.) How far can you go using Amazon EC2 or Condor with the VM universe to set up repeatable test harnesses that can be run from a script (or even on a single machine)? More generally, developing a cool application on top of Amazon EC2 or Condor might be a good project.
 
-(Slightly) more theory-oriented, but also with interesting engineering/learning aspects: build a library based on some process calculus or model, like "service combinators" (easy, I did this in 1999 with minimal mathematical maturity) or the "join-calculus" (slightly harder). Use this to develop some interesting application.
+* (Slightly) more theory-oriented, but also with interesting engineering/learning aspects: build a library based on some process calculus or model, like "service combinators" (easy, I did this in 1999 with minimal mathematical maturity) or the "join-calculus" (slightly harder). Use this to develop some interesting application.
 
-Graph-structure in special-purpose filesystems: Analyze some git repositories for big projects (use the Grit ruby library) and see if you can characterize their structure and usage patterns (writes, sharing, etc). Git and subversion are basically filesystems (git is more interesting because of how history and branching work, though). How would you design a filesystem for storing software projects?
+* Graph-structure in special-purpose filesystems: Analyze some git repositories for big projects (use the Grit ruby library) and see if you can characterize their structure and usage patterns (writes, sharing, etc). Git and subversion are basically filesystems (git is more interesting because of how history and branching work, though). How would you design a filesystem for storing software projects?
