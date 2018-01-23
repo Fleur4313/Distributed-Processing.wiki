@@ -1,6 +1,5 @@
 # Syllabus
-![](https://drive.google.com/file/d/1NaUSKWeeJL_HiysEukFJ5zJbDWqrQb9s/view?usp=sharing)
-
+![Syllabus](https://drive.google.com/file/d/1NaUSKWeeJL_HiysEukFJ5zJbDWqrQb9s/view?usp=sharing)
 # Proposal
 1. Due 2/9 [link](https://docs.google.com/document/d/1sVpJfp-hbRvlBOmF1Jqevl2HqKbxVOQtsCX9BdPGp08/edit?usp=sharing)
 # Report
