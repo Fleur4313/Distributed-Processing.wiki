@@ -30,7 +30,7 @@ Using tree-based computing (www.paradyn.org/mrnet) for traditionally non-hierarc
 
 I'd be happy to discuss these with any potentially interested people.
 
-### ## **Project suggestions from others:**
+### **Project suggestions from others:**
 
 High Speed Network Performance Resilience
 
@@ -72,7 +72,7 @@ and especially http://lwn.net/Articles/383362/ (Links to an external site.)Links
 
 Ideally, the student would submit their patches to the Linux kernel. I know this can be intimidating for many people. However, my experiences in getting changes accepted have been positive and I will help the student prepare their patch submission.
 
-**### Project ideas given in previous semesters**
+### **Project ideas given in previous semesters**
 
 Project Hail (mostly due to Jeff Garzik and Pete Zaitcev at RHT) is here: http://hail.wiki.kernel.org/index.php/Main_Page The most interesting part of this is CLD. Your students who are filesystem-inclined could build a distributed file system (or storage for a distributed version-control system) (see FUSE or MacFUSE for this or any other fs project); your students who are database-inclined could build a distributed implementation of datalog, a more interesting KVS, or a column-oriented db (ala bigtable, etc).
 
